@@ -1,0 +1,36 @@
+#titulo {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333333;
+    margin-top: 20px;
+}
+
+p{
+    color : #b2b2b2;
+}
+span {
+    color: yellow;
+}
+
+#car {
+
+    background: black;
+    color: white;
+    padding: 10px;
+    border: 5px solid rgb(235, 224, 224);
+    height: 210px;
+    width: 290px;
+    border-radius: 4px;
+    font-family: Arial, sans-serif;
+    margin: 100px;
+     
+    button {
+        background: #febe01;
+        color: black;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 5px;
+        cursor: pointer;
+    }
+    
+}
